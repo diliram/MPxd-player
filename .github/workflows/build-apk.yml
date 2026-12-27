@@ -37,3 +37,4 @@ jobs:
         with:
           name: mpx-player-apk
           path: app/build/outputs/apk/**/*.apk
+          if-no-files-found: error
